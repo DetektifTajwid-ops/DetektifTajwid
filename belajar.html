@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Belajar Tajwid</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f7fb;
+      color:#1e293b;
+      line-height:1.8;
+    }
+
+    /* HEADER */
+
+    header{
+      background:linear-gradient(135deg,#0f766e,#14b8a6);
+      color:white;
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    header p{
+      max-width:900px;
+      margin:auto;
+      font-size:18px;
+      opacity:0.95;
+    }
+
+    /* NAVIGATION */
+
+    nav{
+      background:white;
+      padding:15px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    nav ul{
+      display:flex;
+      gap:15px;
+      flex-wrap:wrap;
+      justify-content:center;
+      list-style:none;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#0f766e;
+      font-weight:bold;
+      padding:10px 16px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      background:#14b8a6;
+      color:white;
+    }
+
+    /* CONTAINER */
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:40px auto;
+    }
+
+    /* BAB */
+
+    .bab{
+      background:white;
+      margin-bottom:45px;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    }
+
+    .bab-title{
+      color:#0f766e;
+      font-size:36px;
+      margin-bottom:20px;
+      border-bottom:4px solid #14b8a6;
+      padding-bottom:12px;
+    }
+
+    /* SUBBAB */
+
+    .subbab{
+      margin-top:35px;
+      padding:25px;
+      background:#f8fafc;
+      border-radius:16px;
+      border-left:6px solid #14b8a6;
+    }
+
+    .subbab h3{
+      color:#0f172a;
+      margin-bottom:18px;
+      font-size:26px;
+    }
+
+    .subbab h4{
+      margin-top:25px;
+      margin-bottom:12px;
+      color:#0f766e;
+      font-size:22px;
+    }
+
+    p{
+      margin-bottom:18px;
+      text-align:justify;
+    }
+
+    ul{
+      margin-left:25px;
+      margin-bottom:20px;
+    }
+
+    li{
+      margin-bottom:12px;
+    }
+
+    .arab{
+      direction:rtl;
+      text-align:right;
+      font-size:32px;
+      margin:18px 0;
+      color:#111827;
+      font-weight:bold;
+    }
+
+    /* IMAGE */
+
+    img{
+      width:100%;
+      max-width:700px;
+      margin:25px auto;
+      display:block;
+      border-radius:14px;
+      box-shadow:0 4px 14px rgba(0,0,0,0.12);
+    }
+
+    /* VIDEO */
+
+    iframe{
+      width:100%;
+      height:420px;
+      border:none;
+      border-radius:18px;
+      margin-top:25px;
+    }
+
+    /* RINGKASAN */
+
+    .ringkasan{
+      margin-top:30px;
+      background:#ecfeff;
+      padding:25px;
+      border-radius:16px;
+      border-left:7px solid #06b6d4;
+    }
+
+    .ringkasan h4{
+      margin-bottom:12px;
+      color:#0c4a6e;
+      font-size:22px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:35px;
+      margin-top:60px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:36px;
+      }
+
+      .bab-title{
+        font-size:28px;
+      }
+
+      .subbab h3{
+        font-size:22px;
+      }
+
+      iframe{
+        height:250px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>Belajar Tajwid Lengkap</h1>
+
+    <p>
+      Website pembelajaran ilmu tajwid lengkap mulai dari pengantar tajwid,
+      makhorijul huruf, sifat huruf, hukum nun sukun dan tanwin,
+      hukum mim mati, qolqolah, hingga hukum mad.
+    </p>
+
+  </header>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+
+    <ul>
+      <li><a href="#bab1">Bab 1</a></li>
+      <li><a href="#bab2">Bab 2</a></li>
+      <li><a href="#bab3">Bab 3</a></li>
+      <li><a href="#bab4">Bab 4</a></li>
+      <li><a href="#bab5">Bab 5</a></li>
+      <li><a href="#bab6">Bab 6</a></li>
+      <li><a href="#bab7">Bab 7</a></li>
+    </ul>
+
+  </nav>
+
+  <div class="container">
+
+    <!-- BAB 1 -->
+
+    <section class="bab" id="bab1">
+
+      <h2 class="bab-title">Bab 1: Pengantar Tajwid</h2>
+
+      <div class="subbab">
+
+        <h3>Subbab 1.1: Pengertian Tajwid</h3>
+
+        <p>
+          Tajwid secara bahasa berasal dari kata jawwada yang berarti memperindah atau memperbaiki.
+          Dalam konteks membaca Al-Qur’an, tajwid adalah ilmu yang mengajarkan cara melafalkan
+          huruf-huruf hijaiyah dengan benar sesuai dengan tempat keluarnya (makhraj)
+          dan sifat-sifatnya.
+        </p>
+
+        <p>
+          Secara sederhana, tajwid dapat dipahami sebagai aturan membaca Al-Qur’an dengan baik dan benar,
+          sehingga setiap huruf terdengar jelas dan tidak berubah maknanya.
+          Membaca tanpa tajwid berpotensi menimbulkan kesalahan dalam pengucapan
+          yang bisa memengaruhi arti ayat.
+        </p>
+
+      </div>
+
+      <div class="subbab">
+
+        <h3>Subbab 1.2: Hukum Mempelajari Tajwid</h3>
+
+        <p>
+          Mempelajari ilmu tajwid hukumnya fardhu kifayah,
+          artinya cukup sebagian umat Islam yang mendalaminya.
+          Namun, mengamalkan tajwid saat membaca Al-Qur’an hukumnya fardhu ‘ain,
+          yaitu wajib bagi setiap muslim.
+        </p>
+
+        <p>
+          Hal ini karena Al-Qur’an merupakan kalam Allah yang harus dijaga keasliannya,
+          termasuk dalam cara membacanya.
+          Kesalahan dalam membaca bisa menyebabkan perubahan makna,
+          sehingga penting bagi setiap muslim untuk berusaha membaca dengan benar sesuai kaidah.
+        </p>
+
+      </div>
+
+      <div class="subbab">
+
+        <h3>Subbab 1.3: Tujuan Membaca Al-Qur’an dengan Tajwid</h3>
+
+        <ul>
+
+          <li>
+            <strong>Menjaga keaslian bacaan Al-Qur’an</strong><br>
+            Dengan tajwid, bacaan tetap sesuai dengan yang diajarkan oleh Rasulullah ﷺ.
+          </li>
+
+          <li>
+            <strong>Menghindari kesalahan (lahn)</strong><br>
+            Kesalahan dalam membaca bisa terjadi secara jelas maupun samar,
+            dan tajwid membantu meminimalisirnya.
+          </li>
+
+          <li>
+            <strong>Memperindah bacaan Al-Qur’an</strong><br>
+            Bacaan menjadi lebih tartil (teratur, jelas, dan enak didengar).
+          </li>
+
+          <li>
+            <strong>Meningkatkan pemahaman dan kekhusyukan</strong><br>
+            Membaca dengan benar membantu lebih menghayati makna ayat.
+          </li>
+
+          <li>
+            <strong>Sebagai bentuk ibadah</strong><br>
+            Membaca Al-Qur’an dengan baik bernilai pahala dan menunjukkan penghormatan terhadap kitab suci.
+          </li>
+
+        </ul>
+
+        <iframe src="https://www.youtube.com/embed/BxYDZUmuw9w"></iframe>
+
+      </div>
+
+      <div class="ringkasan">
+
+        <h4>Ringkasan Bab 1</h4>
+
+        <p>
+          Bab ini membahas pengenalan dasar tentang ilmu tajwid,
+          pentingnya membaca Al-Qur’an sesuai kaidah yang benar,
+          serta hukum mempelajari tajwid bagi setiap muslim.
+        </p>
+
+      </div>
+
+    </section>
+
+<!-- BAB 2 --> 
+
+<section class="bab" id="bab2">
+
+  <h2 class="bab-title">
+    Bab 2: Makhorijul Huruf
+  </h2>
+  
+  </div>
+
+  <!-- GAMBAR -->
+  <img
+    src="https://i.ibb.co.com/5XmYnGgV/Chat-GPT-Image-May-13-2026-03-17-06-PM.png"
+    alt="Belajar Tajwid"
+  >
+
+  <img
+    src="https://i.ibb.co.com/spMHgCTB/Chat-GPT-Image-May-13-2026-10-36-54-AM.png"
+    alt="Belajar Tajwid"
+  >
+
+  <!-- SUBBAB -->
+  <div class="subbab">
+
+    <h3>
+      Subbab 2.1: Tempat Keluarnya Huruf Hijaiyah
+    </h3>
+
+    <p>
+      Makharijul huruf adalah tempat keluarnya huruf-huruf hijaiyah saat diucapkan.
+      Setiap huruf dalam Al-Qur’an memiliki posisi keluarnya masing-masing,
+      baik dari tenggorokan, lidah, bibir, maupun rongga mulut.
+    </p>
+
+    <p>
+      Memahami makhraj sangat penting karena perbedaan sedikit saja
+      dalam posisi pengucapan dapat menghasilkan bunyi huruf yang berbeda.
+      Misalnya, huruf ب (ba) keluar dari kedua bibir yang dirapatkan,
+      sedangkan huruf ف (fa) keluar dari pertemuan bibir bawah dengan gigi atas.
+    </p>
+
+  </div>
+
+  <!-- SUBBAB -->
+  <div class="subbab">
+
+    <h3>
+      Subbab 2.2: Pembagian Makhroj
+    </h3>
+
+    <h4>
+      A. Huruf yang Keluar dari Dua Bibir (Asy-Syafatain)
+    </h4>
+
+    <ul>
+
+      <li>
+        <strong>Huruf Fa’ (ف)</strong><br>
+        Ujung gigi atas ditekan secara lembut ke bibir bawah sehingga ada sedikit rongga di antaranya.
+      </li>
+
+      <li>
+        <strong>Huruf Wau (و)</strong><br>
+        Bibir atas dan bawah dibulatkan.
+      </li>
+
+      <li>
+        <strong>Huruf Ba’ (ب)</strong><br>
+        Kedua bibir ditutup rapat dengan sedikit tekanan.
+      </li>
+
+      <li>
+        <strong>Huruf Mim (م)</strong><br>
+        Kedua bibir dipertemukan secara ringan.
+      </li>
+
+ <!-- VIDEO PEMBELAJARAN -->
+  <div class="video-wrapper">
+
+    <iframe
+      width="100%"
+      height="500"
+      src="https://www.youtube.com/embed/SrzQYclSt5g"
+      title="Video Makhorijul Huruf"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+    
+    </ul>
+
+  </div>
+
+</section>
+
+</div>
+
+</body>
+</html><!-- ========================= -->
+<!-- BAB 3 : SIFAT-SIFAT HURUF -->
+<!-- ========================= -->
+
+<section id="bab3" class="materi-section">
+  <div class="container">
+    <h1>Bab 3: Sifat-Sifat Huruf</h1>
+
+    <div class="ringkasan-box">
+      <h3>Ringkasan Bab 3</h3>
+      <p>
+        Bab ini menjelaskan tentang Sifat huruf karakter atau watak yang melekat pada setiap huruf hijaiyah ketika diucapkan. Setelah memahami makhraj, mempelajari sifat huruf penting agar bacaan Al-Qur’an menjadi benar, indah, dan tidak tertukar antarhuruf yang makhrajnya sama.
+      </p>
+    </div>
+
+    <div class="gambar-materi">
+      <img src="https://i.ibb.co.com/F4cSMXWw/IMG-5930-PNG.jpg" alt="Belajar Tajwid">
+    </div>
+
+    <!-- Subbab 3.1 -->
+    <div class="subbab">
+      <h2>Subbab 3.1: Pengertian Sifat Huruf</h2>
+
+      <p>
+        Al-Qur’an adalah kitab suci yang keindahannya terpancar dari cara membacanya yang benar.
+        Setelah kita mengenal Makhraj (tempat keluarnya huruf), langkah selanjutnya agar bacaan kita sempurna adalah mempelajari Sifat Huruf.
+      </p>
+
+      <p>
+        Sifat huruf adalah karakteristik atau "watak" yang melekat pada setiap huruf hijaiyah saat diucapkan.
+        Jika Makhraj adalah "alamat rumah" huruf, maka Sifat Huruf adalah "sifat atau perilaku" penghuninya.
+      </p>
+
+      <p>
+        Dengan memahami sifat-sifat ini, kita bisa membedakan dua huruf yang makhrajnya sama
+        (seperti huruf Ta (ت) dan Tho (ط)) agar tidak tertukar suaranya.
+      </p>
+
+      <p>
+        Secara garis besar, sifat huruf dibagi menjadi dua kelompok besar:
+        <strong>Sifat Lazimah</strong> dan <strong>Sifat ‘Aridhah</strong>.
+      </p>
+    </div>
+
+    <!-- Subbab 3.2 -->
+    <div class="subbab">
+      <h2>Subbab 3.2: Sifat Lazimah (Sifat yang Selalu Ada)</h2>
+
+      <p>
+        Sifat Lazimah adalah karakter asli yang selalu menempel pada huruf tersebut dalam kondisi apa pun
+        (baik saat berharakat maupun mati).
+      </p>
+
+      <h3>1. Hams vs Jahr (Aliran Udara)</h3>
+
+      <div class="materi-card">
+        <h4>Hams</h4>
+        <p>
+          Mengalirnya udara saat mengucapkan huruf.
+          Hurufnya terkumpul dalam kalimat:
+        </p>
+
+        <div class="arab-box">
+          فَحَثُّهُ شَخْصٌ سَكَتْ
+        </div>
+
+        <p>
+          Contoh: Huruf Fa (ف) atau Sin (س) yang terasa ada hembusan angin.
+        </p>
+      </div>
+
+      <div class="materi-card">
+        <h4>Jahr</h4>
+        <p>
+          Jelas dan tertahannya aliran udara.
+          Ini adalah lawan dari Hams (huruf sisa dari huruf hams).
+        </p>
+      </div>
+
+      <h3>2. Syiddah vs Rakhawah (Aliran Suara)</h3>
+
+      <div class="materi-card">
+        <h4>Syiddah</h4>
+        <p>Suara tertahan dengan kuat.</p>
+
+        <div class="arab-box">
+          أَجِدُ قَطٍ بَكَتْ
+        </div>
+      </div>
+
+      <div class="materi-card">
+        <h4>Rakhawah</h4>
+        <p>Suara terlepas atau mengalir.</p>
+      </div>
+
+      <div class="materi-card">
+        <h4>Tawassuth</h4>
+        <p>
+          Berada di tengah-tengah
+          (tidak terlalu tertahan, tidak terlalu lepas),
+          yaitu huruf:
+        </p>
+
+        <div class="arab-box">
+          لِنْ عُمَرَ
+        </div>
+      </div>
+
+      <h3>3. Qolqolah (Pantulan)</h3>
+
+      <p>
+        Getaran suara tambahan saat huruf dalam keadaan sukun/mati.
+      </p>
+
+      <div class="arab-box">
+        قُطْبُ جَدٍ
+      </div>
+    </div>
+
+    <!-- Subbab 3.3 -->
+    <div class="subbab">
+      <h2>Subbab 3.3: Sifat ‘Aridhah (Sifat Sewaktu-waktu)</h2>
+
+      <p>
+        Berbeda dengan Sifat Lazimah, Sifat ‘Aridhah adalah karakter yang muncul hanya dalam kondisi tertentu.
+      </p>
+
+      <p>
+        Yang paling sering kita temui adalah hukum Tafkhim dan Tarqiq.
+      </p>
+
+      <div class="materi-card">
+        <h3>A. Tafkhim (Tebal)</h3>
+
+        <p>
+          Tafkhim artinya menebalkan suara huruf sehingga mulut terasa penuh saat mengucapkannya.
+        </p>
+
+        <p>
+          Kondisi:
+          Huruf-huruf Istila'
+        </p>
+
+        <div class="arab-box">
+          خص ضغط قظ
+        </div>
+
+        <p>Selalu dibaca tebal.</p>
+
+        <p>
+          Contoh pada Huruf Ra (ر):
+          Ra dibaca tebal jika berharakat Fathah atau Dhammah.
+        </p>
+
+        <div class="contoh-box">
+          رَبُّكَ (Robbuka)
+        </div>
+
+        <p>
+          Suara "R" terdengar bulat dan tebal.
+        </p>
+      </div>
+
+      <div class="materi-card">
+        <h3>B. Tarqiq (Tipis)</h3>
+
+        <p>
+          Tarqiq artinya menipiskan suara huruf.
+        </p>
+
+        <p>
+          Kondisi:
+          Sebagian besar huruf hijaiyah dibaca tipis (Istifal).
+        </p>
+
+        <p>
+          Contoh pada Huruf Ra (ر):
+          Ra dibaca tipis jika berharakat Kasrah.
+        </p>
+
+        <div class="contoh-box">
+          رِزْقًا (Rizqon)
+        </div>
+
+        <p>
+          Suara "R" terdengar ringan dan tipis.
+        </p>
+
+        <p>
+          Contoh pada Lam (ل):
+          Huruf Lam pada lafaz Allah dibaca tipis jika didahului harakat kasrah (Lillah).
+        </p>
+      </div>
+
+      <div class="video-box">
+        <h3>Video Pembelajaran Bab 3</h3>
+
+        <iframe width="100%" height="400"
+          src="https://www.youtube.com/embed/zsmbbZ0ia4s"
+          title="Video Bab 3"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================= -->
+<!-- BAB 4 : HUKUM NUN SUKUN -->
+<!-- ========================= -->
+
+<section id="bab4" class="materi-section">
+  <div class="container">
+
+    <h1>Bab 4: Hukum Nun Sukun dan Tanwin</h1>
+
+    <div class="ringkasan-box">
+      <h3>Ringkasan Bab 4</h3>
+      <p>
+        Bab ini menjelaskan tentang memahami kelima hukum bacaan,
+        pembaca Al-Qur’an dapat membedakan cara membaca Nun sukun dan tanwin secara tepat,
+        sehingga bacaan menjadi lebih fasih, indah, dan sesuai dengan kaidah tajwid.
+      </p>
+    </div>
+
+    <p>
+      Hukum bacaan Nun Sukun (نْ) dan Tanwin
+      (ــًــ ،ــٍــ ،ــٌــ)
+      ada 5 macam.
+    </p>
+
+    <!-- 4.1 -->
+    <div class="subbab">
+      <h2>Subbab 4.1: Idzhar Halqi (إظهار حلقي)</h2>
+
+      <p>
+        Apabila huruf Nun Sukun (نْ) atau Tanwin bertemu dengan salah satu huruf halqi berikut:
+      </p>
+
+      <div class="arab-box">
+        ء ، هـ ، ع ، ح ، غ ، خ
+      </div>
+
+      <p>
+        maka hukum bacaannya disebut Idzhar Halqi.
+      </p>
+
+      <h3>Pengertian</h3>
+
+      <ul>
+        <li>Idzhar artinya: jelas atau terang.</li>
+        <li>Halqi artinya: tenggorokan.</li>
+      </ul>
+
+      <p>
+        Disebut Idzhar Halqi karena huruf-huruf tersebut keluar dari tenggorokan.
+      </p>
+
+      <h3>Cara Membaca</h3>
+
+      <p>
+        Nun sukun atau tanwin harus dibaca jelas dan terang, tanpa dengung.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        مِنْهُ <br>
+        عَلِيمٌ حَكِيمٌ <br>
+        سَمِيعٌ عَلِيمٌ
+      </div>
+    </div>
+
+    <!-- 4.2 -->
+    <div class="subbab">
+      <h2>Subbab 4.2: Idgham Bi Ghunnah (إدغام بغنة)</h2>
+
+      <p>
+        Apabila huruf Nun Sukun (نْ) atau Tanwin bertemu dengan huruf:
+      </p>
+
+      <div class="arab-box">
+        ي ، ن ، م ، و
+      </div>
+
+      <h3>Pengertian</h3>
+
+      <ul>
+        <li>Idgham artinya: memasukkan atau meleburkan.</li>
+        <li>Bi Ghunnah artinya: dengan dengung.</li>
+      </ul>
+
+      <h3>Cara Membaca</h3>
+
+      <p>
+        Nun sukun atau tanwin dilebur ke huruf setelahnya disertai dengung.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        مِنْ وَلِيٍّ <br>
+        مِنْ نَصِيرٍ <br>
+        عَلِيمٌ مُحِيطٌ
+      </div>
+    </div>
+
+    <!-- 4.3 -->
+    <div class="subbab">
+      <h2>Subbab 4.3: Idgham Bila Ghunnah (إدغام بلا غنة)</h2>
+
+      <p>
+        Apabila huruf Nun Sukun (نْ) atau Tanwin bertemu dengan:
+      </p>
+
+      <div class="arab-box">
+        ل ، ر
+      </div>
+
+      <h3>Pengertian</h3>
+
+      <ul>
+        <li>Idgham artinya: memasukkan.</li>
+        <li>Bila Ghunnah artinya: tanpa dengung.</li>
+      </ul>
+
+      <h3>Cara Membaca</h3>
+
+      <p>
+        Nun sukun atau tanwin dilebur ke huruf setelahnya tanpa dengung.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        مِنْ رَبِّهِمْ <br>
+        رِزْقًا لَكُمْ
+      </div>
+    </div>
+
+    <!-- 4.4 -->
+    <div class="subbab">
+      <h2>Subbab 4.4: Iqlab (إقلاب)</h2>
+
+      <p>
+        Apabila huruf Nun Sukun (نْ) atau Tanwin bertemu dengan huruf:
+      </p>
+
+      <div class="arab-box">
+        ب
+      </div>
+
+      <h3>Pengertian</h3>
+
+      <p>
+        Iqlab artinya: membalik atau menukar.
+      </p>
+
+      <h3>Cara Membaca</h3>
+
+      <p>
+        Nun sukun atau tanwin dibaca berubah menjadi bunyi Mim (م) disertai dengung.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        أَنْبِئْهُمْ <br>
+        سَمِيعٌ بَصِيرٌ
+      </div>
+    </div>
+
+    <!-- 4.5 -->
+    <div class="subbab">
+      <h2>Subbab 4.5: Ikhfa’ Haqiqi (إخفاء حقيقي)</h2>
+
+      <p>
+        Apabila huruf Nun Sukun (نْ) atau Tanwin bertemu dengan salah satu dari 15 huruf berikut:
+      </p>
+
+      <div class="arab-box">
+        ت ، ث ، ج ، د ، ذ ، ز ، س ، ش ، ص ، ض ، ط ، ظ ، ف ، ق ، ك
+      </div>
+
+      <h3>Pengertian</h3>
+
+      <ul>
+        <li>Ikhfa’ artinya: menyamarkan atau menyembunyikan.</li>
+        <li>Haqiqi artinya: sungguh-sungguh atau benar-benar.</li>
+      </ul>
+
+      <h3>Cara Membaca</h3>
+
+      <p>
+        Nun sukun atau tanwin dibaca samar antara idzhar dan idgham, disertai dengung.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        أَنْفُسَكُمْ <br>
+        مِنْ قَبْلِ <br>
+        عَلِيمٌ خَبِيرٌ
+      </div>
+    </div><!-- ========================= -->
+<!-- BAB 5 : HUKUM MIM MATI -->
+<!-- ========================= -->
+
+<section id="bab5" class="materi-section">
+  <div class="container">
+
+    <h1>Bab 5: Hukum Mim Mati</h1>
+
+    <div class="ringkasan-box">
+      <h3>Ringkasan Bab 5</h3>
+
+      <p>
+        Bab ini menjelaskan tentang Mim sukun (مْ) huruf mim yang tidak berharakat dan memiliki cara baca yang berbeda-beda tergantung huruf yang mengikutinya. Oleh karena itu, memahami hukum Mim sukun sangat penting agar bacaan Al-Qur’an sesuai dengan kaidah tajwid, terdengar jelas, indah, dan tidak keliru.
+      </p>
+    </div>
+
+    <div class="gambar-materi">
+      <img
+        src="https://i.ibb.co.com/sJyxqgct/foto-hukum-mim-mati.png"
+        alt="Belajar Tajwid">
+    </div>
+
+    <!-- Subbab 5.1 -->
+    <div class="subbab">
+      <h2>Subbab 5.1: Pengertian Mim Mati</h2>
+
+      <p>
+        Al-Qur’an merupakan kitab suci umat Islam yang harus dibaca dengan baik dan benar.
+        Agar bacaan Al-Qur’an terdengar indah serta sesuai dengan aturan,
+        maka diperlukan ilmu tajwid.
+      </p>
+
+      <p>
+        Ilmu tajwid adalah ilmu yang mempelajari cara membaca Al-Qur’an dengan tepat
+        sesuai makhraj dan sifat huruf hijaiyah.
+      </p>
+
+      <p>
+        Dengan mempelajari tajwid, seseorang dapat membaca Al-Qur’an lebih lancar,
+        jelas, dan enak didengar.
+      </p>
+
+      <p>
+        Salah satu materi penting dalam ilmu tajwid adalah hukum Mim Sukun.
+        Mim sukun adalah huruf mim (م) yang dibaca mati atau tidak memiliki harakat.
+      </p>
+
+      <p>
+        Huruf mim sukun dapat memiliki cara baca yang berbeda-beda
+        tergantung huruf setelahnya.
+      </p>
+
+      <p>
+        Oleh karena itu, memahami hukum Mim Sukun sangat penting
+        agar tidak terjadi kesalahan saat membaca Al-Qur’an.
+      </p>
+
+      <p>
+        Hukum Mim Sukun terdiri dari tiga macam, yaitu:
+      </p>
+
+      <ul>
+        <li>Ikhfa Syafawi</li>
+        <li>Idgham Mimi</li>
+        <li>Izhar Syafawi</li>
+      </ul>
+
+      <p>
+        Ketiga hukum tersebut mempunyai cara membaca yang berbeda.
+        Ada yang dibaca samar dengan dengungan,
+        ada yang dibaca melebur,
+        dan ada juga yang dibaca jelas tanpa dengung.
+      </p>
+
+      <p>
+        Mempelajari hukum Mim Sukun tidak hanya membantu membaca Al-Qur’an dengan benar,
+        tetapi juga membuat bacaan menjadi lebih indah dan mudah dipahami.
+      </p>
+
+      <p>
+        Dengan penjelasan yang sederhana dan contoh-contoh yang mudah dipelajari,
+        diharapkan anak-anak dapat lebih semangat belajar tajwid
+        dan semakin cinta membaca Al-Qur’an.
+      </p>
+    </div>
+
+    <!-- Subbab 5.2 -->
+    <div class="subbab">
+      <h2>Subbab 5.2: Ikhfa Syafawi</h2>
+
+      <p>
+        Secara bahasa, ikhfa berarti menyamarkan atau menyembunyikan,
+        sedangkan syafawi berarti bibir.
+      </p>
+
+      <p>
+        Adapun menurut istilah,
+        Ikhfa Syafawi adalah cara membaca mim sukun
+        dengan bacaan di antara izhar dan idgham tanpa tasydid,
+        serta disertai dengungan (ghunnah)
+        yang dipanjangkan pada huruf mim sukun.
+      </p>
+
+      <p>
+        Ikhfa’ syafawi yaitu apabila ada mim sukun (mati)
+        bertemu dengan huruf ba’ (ب).
+      </p>
+
+      <p>
+        Cara membacanya yaitu mim tampak samar disertai mendengung.
+      </p>
+
+      <h3>Contoh Bacaan Ikhfa Syafawi</h3>
+
+      <div class="contoh-box">
+        هُمْ بِهِ
+      </div>
+
+      <p>
+        Dibaca: hum bihi
+      </p>
+
+      <div class="contoh-box">
+        تَرْمِيهِمْ بِحِجَارَةٍ
+      </div>
+
+      <p>
+        Dibaca: tarmīhim bihijārah
+      </p>
+
+      <div class="catatan-box">
+        <strong>Keterangan:</strong><br>
+        Karena mim sukun bertemu huruf ba,
+        maka dibaca samar dan berdengung.
+      </div>
+    </div>
+
+    <!-- Subbab 5.4 -->
+    <div class="subbab">
+      <h2>Subbab 5.4: Izhar Syafawi</h2>
+
+      <p>
+        Izhar Syafawi merupakan salah satu hukum tajwid
+        yang terjadi ketika huruf mim sukun (مْ)
+        bertemu dengan salah satu huruf hijaiyah
+        selain huruf mim (م) dan ba (ب).
+      </p>
+
+      <p>
+        Apabila kondisi tersebut terjadi,
+        maka bacaan disebut Izhar Syafawi.
+      </p>
+
+      <p>
+        Cara membacanya dilakukan dengan jelas tanpa dengungan (ghunnah),
+        serta dibaca lancar tanpa terputus.
+      </p>
+
+      <h3>Ciri-ciri Izhar Syafawi</h3>
+
+      <ul>
+        <li>Mim dibaca jelas.</li>
+        <li>Tidak berdengung berlebihan.</li>
+      </ul>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        أَنْعَمْتَ
+      </div>
+
+      <p>
+        Dibaca: an‘amta
+      </p>
+
+      <div class="contoh-box">
+        عَلَيْهِمْ فِيهَا
+      </div>
+
+      <p>
+        Dibaca: ‘alaihim fīhā
+      </p>
+
+      <div class="contoh-box">
+        هُمْ فِيهَا
+      </div>
+
+      <p>
+        Dibaca: hum fīhā
+      </p>
+
+      <div class="catatan-box">
+        <strong>Keterangan:</strong><br>
+        Karena mim sukun bertemu huruf selain ba dan mim,
+        maka dibaca jelas.
+      </div>
+    </div>
+
+    <!-- Subbab 5.5 -->
+    <div class="subbab">
+      <h2>Subbab 5.5: Idhghom Mimi / Mitslain</h2>
+
+      <p>
+        Idgham sering terjadi pada pertemuan dua huruf hijaiyah,
+        baik dalam satu kata maupun antar kata,
+        dengan memperhatikan makhraj
+        (tempat keluarnya huruf)
+        dan sifat dari masing-masing huruf.
+      </p>
+
+      <p>
+        Idhghom Mimi / Mitslain yaitu apabila ada mim mati
+        bertemu dengan huruf mim (م).
+      </p>
+
+      <p>
+        Cara membacanya yaitu dengan cara merapatkan bibir dan mendengung.
+      </p>
+
+      <h3>Ketentuan Bacaan</h3>
+
+      <ul>
+        <li>Mim pertama dimasukkan ke mim kedua.</li>
+        <li>Dibaca dengung 2 harakat.</li>
+      </ul>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        لَهُمْ مَا يَشَاءُونَ
+      </div>
+
+      <p>
+        Dibaca: lahum mā yasyāūn
+      </p>
+
+      <div class="contoh-box">
+        كَمْ مِنْ
+      </div>
+
+      <p>
+        Dibaca dengan dengung pada huruf mim.
+      </p>
+
+      <div class="catatan-box">
+        <strong>Keterangan:</strong><br>
+        Karena ada dua huruf mim bertemu,
+        maka dibaca melebur dan berdengung.
+      </div>
+    </div>
+
+    <div class="video-box">
+      <h3>Video Pembelajaran Bab 5</h3>
+
+      <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/j8KFFgrz1iM"
+        title="Video Bab 5"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ========================= -->
+<!-- BAB 6 : QOLQOLAH -->
+<!-- ========================= -->
+
+<section id="bab6" class="materi-section">
+  <div class="container">
+
+    <h1>Bab 6: Qolqolah dan Lam Tarqiq Lam Tafkhim</h1>
+
+    <div class="ringkasan-box">
+      <h3>Ringkasan Bab 6</h3>
+
+      <p>
+        Bab ini menjelaskan tentang Qolqolah pantulan suara pada 5 huruf tertentu saat sukun atau waqaf, dengan kekuatan pantulan berbeda antara sughra dan kubra. Memahami qolqolah membantu bacaan Al-Qur’an terdengar jelas, tegas, dan sesuai tajwid.
+      </p>
+    </div>
+
+    <!-- Subbab 6.1 -->
+    <div class="subbab">
+      <h2>Subbab 6.1: Pengertian Qolqolah</h2>
+
+      <p>
+        Qolqolah secara bahasa berarti getaran atau pantulan.
+      </p>
+
+      <p>
+        Secara istilah adalah membunyikan huruf tertentu
+        dengan suara tambahan (pantulan)
+        pada makhraj huruf tersebut
+        karena sukun (mati) atau diwaqafkan (berhenti).
+      </p>
+
+      <h3>Huruf Qolqolah</h3>
+
+      <p>
+        Ada 5 huruf yaitu:
+      </p>
+
+      <div class="arab-box">
+        ق ، ط ، ب ، ج ، د
+      </div>
+
+      <p>
+        Sering disingkat:
+        <strong>Baju Ditoko</strong>
+        atau
+        <strong>Qutbu Jadin</strong>.
+      </p>
+
+      <div class="materi-card">
+        <h3>a) Qolqolah Sughro (Kecil)</h3>
+
+        <p>
+          Terjadi jika huruf qalqalah berharkat sukun asli
+          dan letaknya di tengah kata.
+        </p>
+
+        <p>
+          Pantulannya tidak terlalu kuat.
+        </p>
+
+        <h4>Contoh</h4>
+
+        <div class="contoh-box">
+          یَقۡطَعُوۡنَ
+        </div>
+
+        <p>
+          (Yaq-tho'uun)
+        </p>
+
+        <div class="contoh-box">
+          یَدۡخُلُوۡنَ
+        </div>
+
+        <p>
+          (Yad-khuluun)
+        </p>
+      </div>
+
+      <div class="materi-card">
+        <h3>b) Qolqolah Kubra</h3>
+
+        <p>
+          Terjadi jika huruf qalqalah berada di akhir kalimat
+          karena dibaca waqaf (berhenti).
+        </p>
+
+        <p>
+          Pantulannya lebih kuat dan jelas daripada Sughra.
+        </p>
+
+        <h4>Contoh</h4>
+
+        <div class="contoh-box">
+          مِنۡ وَرَآئِهِمۡ مُحِیۡطٌ
+        </div>
+
+        <p>
+          (Muhii-th)
+        </p>
+
+        <div class="contoh-box">
+          لَہَبٍ وَّ تَبَّ
+        </div>
+
+        <p>
+          (Wa tabb)
+        </p>
+
+        <div class="catatan-box">
+          <strong>Catatan:</strong><br>
+          Jika ada tasydid seperti pada kata "Tabb",
+          pantulannya ditekan sejenak baru dilepaskan.
+        </div>
+      </div>
+    </div>
+
+    <!-- Subbab 6.2 -->
+    <div class="subbab">
+      <h2>Subbab 6.2: Pengertian Lam Tarqiq dan Lam Tafkhim</h2>
+
+      <p>
+        Dalam ilmu tajwid,
+        hukum ini umumnya membahas tentang
+        cara membaca huruf Ra (ر)
+        dan Lam (ل) pada lafadz Allah.
+      </p>
+
+      <div class="materi-card">
+        <h3>a) Tafkhim (Tebal)</h3>
+
+        <p>
+          Tafkhim berarti menebalkan suara
+          dengan cara mengangkat pangkal lidah ke langit-langit.
+        </p>
+
+        <h4>Huruf Isti'la</h4>
+
+        <div class="arab-box">
+          خ ، ص ، ض ، ط ، ظ ، غ ، ق
+        </div>
+
+        <p>
+          Semua huruf ini selalu dibaca tebal.
+        </p>
+
+        <h4>Lafadz Allah (Lam Jalalah)</h4>
+
+        <p>
+          Dibaca tebal jika didahului harakat
+          Fathah atau Dhammah.
+        </p>
+
+        <div class="contoh-box">
+          رَسُولُ اللهِ
+        </div>
+
+        <p>
+          Rasululloh
+        </p>
+
+        <div class="contoh-box">
+          عَبْدُ اللهِ
+        </div>
+
+        <p>
+          Abdulloh
+        </p>
+
+        <h4>Huruf Ra (ر) Tebal</h4>
+
+        <ul>
+          <li>Ra berharakat Fathah atau Dhammah (Ro, Ru).</li>
+          <li>Ra sukun didahului huruf berharakat Fathah atau Dhammah (Ar, Ur).</li>
+        </ul>
+      </div>
+
+      <div class="materi-card">
+        <h3>b) Tarqiq (Tipis)</h3>
+
+        <p>
+          Tarqiq berarti menipiskan suara
+          dengan cara menurunkan pangkal lidah.
+        </p>
+
+        <h4>Lafadz Allah (Lam Jalalah)</h4>
+
+        <p>
+          Dibaca tipis jika didahului harakat Kasrah.
+        </p>
+
+        <div class="contoh-box">
+          بِسْمِ اللهِ
+        </div>
+
+        <p>
+          Bismillah
+          (suara "la" tipis, bukan "lo")
+        </p>
+
+        <h4>Huruf Ra (ر) Tipis</h4>
+
+        <ul>
+          <li>Ra berharakat Kasrah (Ri).</li>
+          <li>Ra sukun didahului huruf berharakat Kasrah (Ir).</li>
+          <li>Ra sukun karena waqaf dan didahului huruf Ya sukun (Khayiir, Qadiir).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- VIDEO BAB 6 -->
+    <!-- VIDEO BAB 7 DIPINDAHKAN KE BAB 6 -->
+
+    <div class="video-box">
+      <h3>Video Pembelajaran Bab 6</h3>
+
+      <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/B2-OOTyVc4o"
+        title="Video Bab 6"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="video-box">
+      <h3>Video lam </h3>
+
+      <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/yTpLs3aQ0n8"
+        title="Video Hukum Mad"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
+<!-- ========================= -->
+<!-- BAB 7 : HUKUM MAD -->
+<!-- ========================= -->
+
+<section id="bab7" class="materi-section">
+  <div class="container">
+
+    <h1>Bab 7: Hukum Mad</h1>
+
+    <!-- VIDEO PEMBELAJARAN -->
+    <div class="video-materi">
+
+      <h3>🎥 Video Pembelajaran Bab 7</h3>
+
+      <p>
+        Tonton video pembelajaran berikut untuk memahami
+        hukum mad dengan lebih mudah dan interaktif.
+      </p>
+
+      <div class="video-buttons">
+
+        <a
+          href="https://www.youtube.com/watch?v=yTpLs3aQ0n8&t=30s"
+          target="_blank"
+          class="btn small-btn"
+        >
+          ▶ Video Pembelajaran
+        </a>
+
+        <a
+          href="https://youtube.com/shorts/nNjV-9pml7c?si=NZnYpA5vmjqyhkrw"
+          target="_blank"
+          class="btn short-btn"
+        >
+          🎬 Video Shorts
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="ringkasan-box">
+      <h3>Ringkasan Bab 7</h3>
+
+      <p>
+        Bab ini menjelaskan tentang hukum mad yang mengatur panjang-pendek
+        bacaan dalam Al-Qur’an. Setiap jenis mad memiliki sebab dan panjang
+        bacaan yang berbeda, sehingga pemahaman mad sangat penting agar
+        bacaan sesuai tajwid, indah, dan tidak salah makna.
+      </p>
+    </div>
+
+    <!-- Subbab 7.1 -->
+    <div class="subbab">
+      <h2>Subbab 7.1: Pengertian Mad</h2>
+
+      <p>
+        Kata mad (مد) artinya: memanjangkan.
+      </p>
+
+      <h3>Huruf Mad Ada 3</h3>
+
+      <ul>
+        <li>ا (alif)</li>
+        <li>و (wawu sukun)</li>
+        <li>ي (ya sukun)</li>
+      </ul>
+
+      <h3>Panjang Bacaan Dihitung Dengan Harakat</h3>
+
+      <ul>
+        <li>2 harakat = pendek normal</li>
+        <li>4–6 harakat = lebih panjang</li>
+      </ul>
+    </div>
+
+    <!-- Subbab 7.2 -->
+    <div class="subbab">
+      <h2>Subbab 7.2: Mad Thabi’i</h2>
+
+      <p>
+        Ini yang paling dasar dan paling sering keluar.
+      </p>
+
+      <h3>Ciri-ciri Mad Thabi’i</h3>
+
+      <p>Terjadi ketika:</p>
+
+      <ul>
+        <li>Fathah + alif (ـَا)</li>
+        <li>Dhammah + wawu sukun (ـُو)</li>
+        <li>Kasrah + ya sukun (ـِي)</li>
+      </ul>
+
+      <p>
+        Panjang bacaan 2 harakat.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        قَالَ → qālaa
+      </div>
+
+      <div class="contoh-box">
+        يَقُولُ → yaqūlu
+      </div>
+
+      <div class="contoh-box">
+        فِي → fī
+      </div>
+
+      <div class="catatan-box">
+        <strong>Cara gampang menghafal:</strong><br>
+        Mad thabi’i = mad normal, belum ketemu hamzah atau sukun.
+      </div>
+    </div>
+
+    <!-- Subbab 7.3 -->
+    <div class="subbab">
+      <h2>Subbab 7.3: Mad Badal</h2>
+
+      <p>
+        Terjadi ketika hamzah bertemu huruf mad.
+      </p>
+
+      <p>
+        Panjang bacaan 2 harakat.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        آمَنُوا
+      </div>
+
+      <div class="contoh-box">
+        إِيمَانًا
+      </div>
+    </div>
+
+    <!-- Subbab 7.4 -->
+    <div class="subbab">
+      <h2>Subbab 7.4: Mad Wajib Muttasil</h2>
+
+      <p>
+        “Wajib” = harus panjang.
+      </p>
+
+      <p>
+        “Muttasil” = nyambung dalam satu kata.
+      </p>
+
+      <p>
+        Terjadi ketika huruf mad bertemu hamzah dalam satu kata.
+      </p>
+
+      <p>
+        Panjang bacaan 4–5 harakat.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        جَاءَ
+      </div>
+
+      <div class="contoh-box">
+        السَّمَاءِ
+      </div>
+
+      <div class="catatan-box">
+        Karena ada mad lalu bertemu hamzah dalam satu kata.
+      </div>
+    </div>
+
+    <!-- Subbab 7.5 -->
+    <div class="subbab">
+      <h2>Subbab 7.5: Mad Jaiz Munfasil</h2>
+
+      <p>
+        “Jaiz” = boleh.
+      </p>
+
+      <p>
+        “Munfasil” = terpisah.
+      </p>
+
+      <p>
+        Terjadi ketika huruf mad di akhir kata bertemu hamzah
+        di awal kata berikutnya.
+      </p>
+
+      <p>
+        Panjang bacaan 4–5 harakat.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        فِي أَنْفُسِكُمْ
+      </div>
+
+      <div class="contoh-box">
+        إِنَّا أَعْطَيْنَاكَ
+      </div>
+
+      <div class="catatan-box">
+        Mad ada di kata pertama, hamzah ada di kata kedua.
+      </div>
+    </div>
+
+    <!-- Subbab 7.6 -->
+    <div class="subbab">
+      <h2>Subbab 7.6: Mad ‘Aridh Lissukun</h2>
+
+      <p>
+        Ini muncul kalau berhenti (waqaf).
+      </p>
+
+      <p>
+        Terjadi ketika Mad thabi’i bertemu huruf hidup,
+        lalu dibaca berhenti sehingga menjadi sukun.
+      </p>
+
+      <p>
+        Panjang bacaan boleh:
+      </p>
+
+      <ul>
+        <li>2 harakat</li>
+        <li>4 harakat</li>
+        <li>6 harakat</li>
+      </ul>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        الْعَالَمِينَْ
+      </div>
+
+      <div class="catatan-box">
+        Saat berhenti, huruf akhirnya menjadi sukun karena waqaf.
+      </div>
+    </div>
+
+    <!-- Subbab 7.7 -->
+    <div class="subbab">
+      <h2>Subbab 7.7: Mad Lin</h2>
+
+      <p>
+        Terjadi ketika ada wawu sukun atau ya sukun
+        yang sebelumnya berharakat fathah lalu waqaf.
+      </p>
+
+      <p>
+        Panjang bacaan:
+      </p>
+
+      <ul>
+        <li>2 harakat</li>
+        <li>4 harakat</li>
+        <li>6 harakat</li>
+      </ul>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        خَوْفْ
+      </div>
+
+      <div class="contoh-box">
+        بَيْتْ
+      </div>
+    </div>
+
+    <!-- Subbab 7.8 -->
+    <div class="subbab">
+      <h2>Subbab 7.8: Mad Lazim</h2>
+
+      <p>
+        Ini mad paling panjang dan “wajib banget”.
+      </p>
+
+      <p>
+        Terjadi ketika huruf mad bertemu sukun asli.
+      </p>
+
+      <p>
+        Panjang bacaan 6 harakat.
+      </p>
+
+      <h3>Contoh</h3>
+
+      <div class="contoh-box">
+        الضَّالِّينَ
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+
+  <p>
+    © 2026 Belajar Tajwid Interaktif
+  </p>
+
+</footer>
+
+</body>
+</html>
